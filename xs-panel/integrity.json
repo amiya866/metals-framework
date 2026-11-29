@@ -1,5 +1,5 @@
 {
-  "sig_date": "2026-11-25",
+  "sig_date": "2026-11-27",
   "reasons": [
     "价格交易日与权益日期不一一对应，缺失：2026-11-09,2026-11-12,2026-11-18"
   ],
@@ -14,6 +14,6 @@
   },
   "active": true,
   "status": "不可记账、不可交易",
-  "created_at": "2026-11-29T11:43:37",
-  "incident_sha256": "bd7875b37a5242e4a3e6d3eda75d12febec89ebc0994aebe7faca285b3394cff"
+  "created_at": "2026-11-29T20:13:31",
+  "incident_sha256": "c3a35b2f8227962f24781ff16a310fd5bc7b667d015af55c3a604f44e0ab477d"
 }
