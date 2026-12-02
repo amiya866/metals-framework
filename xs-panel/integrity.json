@@ -1,19 +1,5 @@
 {
-  "sig_date": "2026-12-01",
-  "reasons": [
-    "价格交易日与权益日期不一一对应，缺失：2026-11-09,2026-11-12,2026-11-18"
-  ],
-  "details": {
-    "missing_equity_days": [
-      "2026-11-09",
-      "2026-11-12",
-      "2026-11-18"
-    ],
-    "incomplete_price_days": {},
-    "missing_factor_days": {}
-  },
-  "active": true,
-  "status": "不可记账、不可交易",
-  "created_at": "2026-12-01T15:41:58",
-  "incident_sha256": "48d5d58142bf4c580b943e97629162b1469990661a83a72fe0bb8f2033197e96"
+  "active": false,
+  "status": "账实检查通过",
+  "checked_at": "2026-12-02T09:34:57"
 }
