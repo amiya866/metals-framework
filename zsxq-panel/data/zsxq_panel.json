@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T14:50:28+08:00",
+ "updated_at": "2026-12-03T15:10:17+08:00",
  "source": "主源:纪要小能手_存档.json(5707) + 全量:前沿信息收录_topics_20260905.json(57001)",
  "group": "前沿信息收录",
  "window_days": 90,
@@ -18765,11 +18765,11 @@
  "digest_days": 7,
  "stats": {
   "quality": {
-   "高": 1767,
+   "高": 1766,
    "中": 739
   },
   "filtered_low": 1375,
   "dedup": 13,
-  "out_of_window": 56826
+  "out_of_window": 56827
  }
 }
