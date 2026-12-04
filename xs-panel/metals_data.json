@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:56:15+08:00",
+  "generated_at": "2026-12-04T16:23:36+08:00",
   "source": "https://abysstrades.xyz",
   "items": [
     {
@@ -68,7 +68,8 @@
         "bias": "震荡/等待"
       },
       "url": "https://abysstrades.xyz/#detail?symbol=AU",
-      "stale": false
+      "stale": true,
+      "fetch_error": "curl: (60) schannel: SNI or certificate check failed: SEC_E_WRONG_PRINCIPAL (0x80090322) - Ŀ����Ҫ���Ʋ���ȷ��\r\nMore details here: https://curl.se/docs/sslcerts.html\r\n\r\ncurl failed to"
     },
     {
       "symbol": "AG",
@@ -136,7 +137,8 @@
         "bias": "偏空"
       },
       "url": "https://abysstrades.xyz/#detail?symbol=AG",
-      "stale": false
+      "stale": true,
+      "fetch_error": "curl: (60) schannel: SNI or certificate check failed: SEC_E_WRONG_PRINCIPAL (0x80090322) - Ŀ����Ҫ���Ʋ���ȷ��\r\nMore details here: https://curl.se/docs/sslcerts.html\r\n\r\ncurl failed to"
     },
     {
       "symbol": "CU",
@@ -204,7 +206,8 @@
         "bias": "震荡/等待"
       },
       "url": "https://abysstrades.xyz/#detail?symbol=CU",
-      "stale": false
+      "stale": true,
+      "fetch_error": "curl: (60) schannel: SNI or certificate check failed: SEC_E_WRONG_PRINCIPAL (0x80090322) - Ŀ����Ҫ���Ʋ���ȷ��\r\nMore details here: https://curl.se/docs/sslcerts.html\r\n\r\ncurl failed to"
     },
     {
       "symbol": "AL",
@@ -272,7 +275,8 @@
         "bias": "偏空"
       },
       "url": "https://abysstrades.xyz/#detail?symbol=AL",
-      "stale": false
+      "stale": true,
+      "fetch_error": "curl: (60) schannel: SNI or certificate check failed: SEC_E_WRONG_PRINCIPAL (0x80090322) - Ŀ����Ҫ���Ʋ���ȷ��\r\nMore details here: https://curl.se/docs/sslcerts.html\r\n\r\ncurl failed to"
     },
     {
       "symbol": "ZN",
@@ -340,7 +344,8 @@
         "bias": "震荡/等待"
       },
       "url": "https://abysstrades.xyz/#detail?symbol=ZN",
-      "stale": false
+      "stale": true,
+      "fetch_error": "curl: (60) schannel: SNI or certificate check failed: SEC_E_WRONG_PRINCIPAL (0x80090322) - Ŀ����Ҫ���Ʋ���ȷ��\r\nMore details here: https://curl.se/docs/sslcerts.html\r\n\r\ncurl failed to"
     },
     {
       "symbol": "PB",
@@ -408,7 +413,8 @@
         "bias": "震荡/等待"
       },
       "url": "https://abysstrades.xyz/#detail?symbol=PB",
-      "stale": false
+      "stale": true,
+      "fetch_error": "curl: (60) schannel: SNI or certificate check failed: SEC_E_WRONG_PRINCIPAL (0x80090322) - Ŀ����Ҫ���Ʋ���ȷ��\r\nMore details here: https://curl.se/docs/sslcerts.html\r\n\r\ncurl failed to"
     },
     {
       "symbol": "NI",
@@ -476,7 +482,8 @@
         "bias": "震荡/等待"
       },
       "url": "https://abysstrades.xyz/#detail?symbol=NI",
-      "stale": false
+      "stale": true,
+      "fetch_error": "curl: (60) schannel: SNI or certificate check failed: SEC_E_WRONG_PRINCIPAL (0x80090322) - Ŀ����Ҫ���Ʋ���ȷ��\r\nMore details here: https://curl.se/docs/sslcerts.html\r\n\r\ncurl failed to"
     },
     {
       "symbol": "SN",
@@ -544,15 +551,27 @@
         "bias": "偏空"
       },
       "url": "https://abysstrades.xyz/#detail?symbol=SN",
-      "stale": false
+      "stale": true,
+      "fetch_error": "curl: (60) schannel: SNI or certificate check failed: SEC_E_WRONG_PRINCIPAL (0x80090322) - Ŀ����Ҫ���Ʋ���ȷ��\r\nMore details here: https://curl.se/docs/sslcerts.html\r\n\r\ncurl failed to"
     }
   ],
-  "errors": [],
+  "errors": [
+    "AU: 沿用上一版（curl: (60) schannel: SNI or certificate check failed: SEC_E_WRONG_PRINCIPAL (0x80090322) - Ŀ����Ҫ���Ʋ���ȷ��\r\nMore details here: https://curl.se/docs/sslcerts.html\r\n\r\ncurl failed to）",
+    "AG: 沿用上一版（curl: (60) schannel: SNI or certificate check failed: SEC_E_WRONG_PRINCIPAL (0x80090322) - Ŀ����Ҫ���Ʋ���ȷ��\r\nMore details here: https://curl.se/docs/sslcerts.html\r\n\r\ncurl failed to）",
+    "CU: 沿用上一版（curl: (60) schannel: SNI or certificate check failed: SEC_E_WRONG_PRINCIPAL (0x80090322) - Ŀ����Ҫ���Ʋ���ȷ��\r\nMore details here: https://curl.se/docs/sslcerts.html\r\n\r\ncurl failed to）",
+    "AL: 沿用上一版（curl: (60) schannel: SNI or certificate check failed: SEC_E_WRONG_PRINCIPAL (0x80090322) - Ŀ����Ҫ���Ʋ���ȷ��\r\nMore details here: https://curl.se/docs/sslcerts.html\r\n\r\ncurl failed to）",
+    "ZN: 沿用上一版（curl: (60) schannel: SNI or certificate check failed: SEC_E_WRONG_PRINCIPAL (0x80090322) - Ŀ����Ҫ���Ʋ���ȷ��\r\nMore details here: https://curl.se/docs/sslcerts.html\r\n\r\ncurl failed to）",
+    "PB: 沿用上一版（curl: (60) schannel: SNI or certificate check failed: SEC_E_WRONG_PRINCIPAL (0x80090322) - Ŀ����Ҫ���Ʋ���ȷ��\r\nMore details here: https://curl.se/docs/sslcerts.html\r\n\r\ncurl failed to）",
+    "NI: 沿用上一版（curl: (60) schannel: SNI or certificate check failed: SEC_E_WRONG_PRINCIPAL (0x80090322) - Ŀ����Ҫ���Ʋ���ȷ��\r\nMore details here: https://curl.se/docs/sslcerts.html\r\n\r\ncurl failed to）",
+    "SN: 沿用上一版（curl: (60) schannel: SNI or certificate check failed: SEC_E_WRONG_PRINCIPAL (0x80090322) - Ŀ����Ҫ���Ʋ���ȷ��\r\nMore details here: https://curl.se/docs/sslcerts.html\r\n\r\ncurl failed to）"
+  ],
   "xs": {
-    "active": false,
-    "status": "账实检查通过",
-    "reasons": [],
-    "sig_date": "2026-12-03",
-    "equity": 8978003.47
+    "active": true,
+    "status": "不可记账、不可交易",
+    "reasons": [
+      "影子组合运行异常：TimeoutExpired"
+    ],
+    "sig_date": "2026-12-04",
+    "equity": 8951625.9
   }
 }
