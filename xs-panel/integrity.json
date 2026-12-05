@@ -4,10 +4,13 @@
     "影子组合运行异常：TimeoutExpired"
   ],
   "details": {
+    "missing_equity_days": [],
+    "incomplete_price_days": {},
+    "missing_factor_days": {},
     "exception": "Command '['C:\\\\Users\\\\Yitian Shen\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python314\\\\python.exe', 'D:\\\\Kimi\\\\有色截面配置_2026\\\\影子组合\\\\_xs_shadow.py']' timed out after 600 seconds"
   },
   "active": true,
   "status": "不可记账、不可交易",
-  "created_at": "2026-12-04T16:23:33",
-  "incident_sha256": "e36bd68532cff33cd0ea4afa9d0e59e0cf2d693b957fe855be55ff1d315868ce"
+  "created_at": "2026-12-05T20:56:21",
+  "incident_sha256": "7960a53959ce16f6c7f6f5485483de097c19935ff2fe2544a810cadb78040883"
 }
