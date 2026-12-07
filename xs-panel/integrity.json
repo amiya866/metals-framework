@@ -1,5 +1,5 @@
 {
-  "sig_date": "2026-12-04",
+  "sig_date": "2026-12-07",
   "reasons": [
     "影子组合运行异常：TimeoutExpired"
   ],
@@ -11,6 +11,6 @@
   },
   "active": true,
   "status": "不可记账、不可交易",
-  "created_at": "2026-12-07T14:55:01",
-  "incident_sha256": "7960a53959ce16f6c7f6f5485483de097c19935ff2fe2544a810cadb78040883"
+  "created_at": "2026-12-07T15:39:54",
+  "incident_sha256": "1ed46c93bb8c2957a173584615758e7f9a4e6cf459570f8d6f3b88e95a71e229"
 }
