@@ -599,7 +599,7 @@
       "missing_factor_days": {},
       "exception": "Command '['C:\\\\Users\\\\Yitian Shen\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python314\\\\python.exe', 'D:\\\\Kimi\\\\有色截面配置_2026\\\\影子组合\\\\_xs_shadow.py']' timed out after 600 seconds"
     },
-    "checked_at": "2026-12-05T20:56:21",
+    "checked_at": "2026-12-07T14:55:01",
     "incident_sha256": "7960a53959ce16f6c7f6f5485483de097c19935ff2fe2544a810cadb78040883"
   }
 }
