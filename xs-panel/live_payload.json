@@ -1,5 +1,5 @@
 {
-  "sig_date": "2026-12-04",
+  "sig_date": "2026-12-07",
   "capital": 10000000,
   "equity": 8951625.9,
   "cum": -0.1048,
@@ -211,28 +211,28 @@
   ],
   "scores": [
     [
-      "锌",
-      1.352
-    ],
-    [
-      "镍",
-      1.171
+      "锡",
+      1.437
     ],
     [
       "铝",
-      1.15
+      1.394
     ],
     [
-      "锡",
-      0.552
+      "镍",
+      1.225
+    ],
+    [
+      "锌",
+      1.09
     ],
     [
       "铅",
-      0.308
+      0.446
     ],
     [
       "铜",
-      0.175
+      0.226
     ]
   ],
   "longs": [
@@ -430,14 +430,14 @@
       {
         "factor": "注销占比",
         "weight": 0.24,
-        "z": -0.9,
-        "contrib": -0.215
+        "z": -1.0,
+        "contrib": -0.239
       },
       {
         "factor": "进口盈亏",
         "weight": 0.22,
-        "z": 2.04,
-        "contrib": 0.45
+        "z": 2.71,
+        "contrib": 0.597
       },
       {
         "factor": "升贴水",
@@ -448,54 +448,54 @@
       {
         "factor": "TC变化率",
         "weight": 0.14,
-        "z": 1.28,
-        "contrib": 0.178
+        "z": 1.77,
+        "contrib": 0.247
       },
       {
         "factor": "美元指数变化率",
         "weight": 0.127,
-        "z": -3.01,
-        "contrib": -0.381
+        "z": -2.79,
+        "contrib": -0.353
       },
       {
         "factor": "外盘强弱",
         "weight": 0.097,
-        "z": 1.08,
-        "contrib": 0.105
+        "z": -0.68,
+        "contrib": -0.066
       },
       {
         "factor": "股商背离",
         "weight": -0.018,
-        "z": 0.28,
-        "contrib": -0.005
+        "z": 0.15,
+        "contrib": -0.003
       }
     ],
     "AL": [
       {
         "factor": "股商背离",
         "weight": 0.527,
-        "z": -0.02,
-        "contrib": -0.012
+        "z": 0.29,
+        "contrib": 0.151
       },
       {
         "factor": "动量",
         "weight": -0.473,
-        "z": -2.45,
-        "contrib": 1.161
+        "z": -2.63,
+        "contrib": 1.242
       }
     ],
     "ZN": [
       {
         "factor": "外盘强弱",
         "weight": 0.482,
-        "z": 0.32,
-        "contrib": 0.156
+        "z": -0.24,
+        "contrib": -0.113
       },
       {
         "factor": "动量",
         "weight": -0.437,
-        "z": -2.84,
-        "contrib": 1.243
+        "z": -2.86,
+        "contrib": 1.25
       },
       {
         "factor": "股商背离",
@@ -508,58 +508,60 @@
       {
         "factor": "动量",
         "weight": -0.455,
-        "z": -1.13,
-        "contrib": 0.515
+        "z": -1.18,
+        "contrib": 0.536
       },
       {
         "factor": "股商背离",
         "weight": -0.285,
-        "z": -0.84,
-        "contrib": 0.239
+        "z": -0.87,
+        "contrib": 0.248
       },
       {
         "factor": "外盘强弱",
         "weight": -0.26,
-        "z": 1.72,
-        "contrib": -0.446
+        "z": 1.3,
+        "contrib": -0.339
       }
     ],
     "NI": [
       {
         "factor": "注销占比",
         "weight": 0.388,
-        "z": 6.17,
-        "contrib": 2.396
+        "z": 5.72,
+        "contrib": 2.22
       },
       {
         "factor": "升贴水",
         "weight": 0.352,
         "z": -0.76,
-        "contrib": -0.269
+        "contrib": -0.267
       },
       {
         "factor": "外盘强弱",
         "weight": 0.26,
-        "z": -0.44,
-        "contrib": -0.113
+        "z": -0.24,
+        "contrib": -0.061
       }
     ],
     "SN": [
       {
         "factor": "SOX",
         "weight": 0.535,
-        "z": -0.07,
-        "contrib": -0.035
+        "z": -0.72,
+        "contrib": -0.387
       },
       {
         "factor": "升贴水",
         "weight": 0.465,
-        "z": 1.26,
-        "contrib": 0.587
+        "z": 3.92,
+        "contrib": 1.824
       }
     ]
   },
   "stale": [
+    "镍·纯镍社库(至11-27,滞后6日)",
+    "锡·社库(至11-27,滞后6日)",
     "影子组合运行异常：TimeoutExpired"
   ],
   "why": [
@@ -599,7 +601,7 @@
       "missing_factor_days": {},
       "exception": "Command '['C:\\\\Users\\\\Yitian Shen\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python314\\\\python.exe', 'D:\\\\Kimi\\\\有色截面配置_2026\\\\影子组合\\\\_xs_shadow.py']' timed out after 600 seconds"
     },
-    "checked_at": "2026-12-07T14:55:01",
-    "incident_sha256": "7960a53959ce16f6c7f6f5485483de097c19935ff2fe2544a810cadb78040883"
+    "checked_at": "2026-12-07T15:39:54",
+    "incident_sha256": "1ed46c93bb8c2957a173584615758e7f9a4e6cf459570f8d6f3b88e95a71e229"
   }
 }
