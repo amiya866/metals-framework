@@ -1,14 +1,14 @@
 {
   "NASDAQ":{
     "base":19242.61,
-    "latest":24420.18,
-    "latest_date":"2026-12-17",
-    "change":26.906796947
+    "latest":24888.18,
+    "latest_date":"2026-12-18",
+    "change":29.3388994528
   },
   "SP500":{
     "base":5935.94,
-    "latest":7196.6,
-    "latest_date":"2026-12-17",
-    "change":21.23774836
+    "latest":7301.33,
+    "latest_date":"2026-12-18",
+    "change":23.0020856006
   }
 }
