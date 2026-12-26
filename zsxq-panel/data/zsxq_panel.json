@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T01:30:25+08:00",
+ "updated_at": "2026-12-27T01:51:12+08:00",
  "source": "主源:纪要小能手_存档.json(6565) + 全量:前沿信息收录_topics_20260905.json(57001) + 直拉补漏近14天(300)",
  "group": "前沿信息收录",
  "window_days": 90,
@@ -3465,7 +3465,7 @@
     "category": "观点讨论",
     "comms": [],
     "files": [],
-    "readers": 152
+    "readers": 153
    },
    {
     "date": "2026-12-26",
@@ -3519,7 +3519,7 @@
     "category": "观点讨论",
     "comms": [],
     "files": [],
-    "readers": 148
+    "readers": 149
    },
    {
     "date": "2026-12-26",
@@ -3840,7 +3840,7 @@
     "category": "观点讨论",
     "comms": [],
     "files": [],
-    "readers": 316
+    "readers": 317
    },
    {
     "date": "2026-12-25",
@@ -7250,22 +7250,6 @@
    },
    {
     "date": "2026-12-26",
-    "title": "⠀",
-    "summary": "⠀",
-    "points": [
-     "⠀"
-    ],
-    "full": "⠀",
-    "source": "知识星球·前沿信息收录",
-    "url": "https://wx.zsxq.com/topic/22258122412848841",
-    "quality": "中",
-    "category": "其他",
-    "comms": [],
-    "files": [],
-    "readers": 146
-   },
-   {
-    "date": "2026-12-26",
     "title": "12月26日晚间信息总结",
     "summary": "12月26日晚间信息总结",
     "points": [
@@ -7274,6 +7258,22 @@
     "full": "12月26日晚间信息总结",
     "source": "知识星球·前沿信息收录",
     "url": "https://wx.zsxq.com/topic/45548155215828118",
+    "quality": "中",
+    "category": "其他",
+    "comms": [],
+    "files": [],
+    "readers": 147
+   },
+   {
+    "date": "2026-12-26",
+    "title": "⠀",
+    "summary": "⠀",
+    "points": [
+     "⠀"
+    ],
+    "full": "⠀",
+    "source": "知识星球·前沿信息收录",
+    "url": "https://wx.zsxq.com/topic/22258122412848841",
     "quality": "中",
     "category": "其他",
     "comms": [],
@@ -7326,7 +7326,7 @@
     "category": "其他",
     "comms": [],
     "files": [],
-    "readers": 107
+    "readers": 108
    },
    {
     "date": "2026-12-26",
@@ -16681,7 +16681,7 @@
      "title": "🌍 德意志银行 2027 地缘...",
      "dir": "中性",
      "url": "https://wx.zsxq.com/topic/14425844184242182",
-     "readers": 152
+     "readers": 153
     },
     {
      "date": "2026-12-25",
@@ -17051,7 +17051,7 @@
      "title": "🌍 德意志银行 2027 地缘...",
      "dir": "中性",
      "url": "https://wx.zsxq.com/topic/14425844184242182",
-     "readers": 152
+     "readers": 153
     },
     {
      "date": "2026-12-04",
@@ -17749,7 +17749,7 @@
    "quality": "高",
    "category": "观点讨论",
    "comms": [],
-   "readers": 152,
+   "readers": 153,
    "summary": "🌍 德意志银行 2027 地缘政治展望 · 风险在于：美国的战略目标和可用资源之间的缺口持续拉大"
   },
   {
@@ -17779,8 +17779,18 @@
    "quality": "高",
    "category": "观点讨论",
    "comms": [],
-   "readers": 148,
+   "readers": 149,
    "summary": "据 SemiAnalysis 称，中国 DUV（深紫外）光刻设备厂商\"宇量昇\"（Yuliangsheng）今年预计只能产出 5 台 DUV 机器，低于其最初 12 台的目标 · 背后的原因是：该公司无法按时拿到关键零部件，包括透镜和图像传感器"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "12月26日晚间信息总结",
+   "url": "https://wx.zsxq.com/topic/45548155215828118",
+   "quality": "中",
+   "category": "其他",
+   "comms": [],
+   "readers": 147,
+   "summary": "12月26日晚间信息总结"
   },
   {
    "date": "2026-12-26",
@@ -17791,16 +17801,6 @@
    "comms": [],
    "readers": 146,
    "summary": "⠀"
-  },
-  {
-   "date": "2026-12-26",
-   "title": "12月26日晚间信息总结",
-   "url": "https://wx.zsxq.com/topic/45548155215828118",
-   "quality": "中",
-   "category": "其他",
-   "comms": [],
-   "readers": 146,
-   "summary": "12月26日晚间信息总结"
   },
   {
    "date": "2026-12-26",
@@ -17969,7 +17969,7 @@
    "quality": "中",
    "category": "其他",
    "comms": [],
-   "readers": 107,
+   "readers": 108,
    "summary": "Jensen 在 $ANT 上的复仇篇章开始了"
   },
   {
